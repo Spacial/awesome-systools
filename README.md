@@ -513,6 +513,7 @@ ansible_python_interpreter=/usr/bin/python3
 - [Canary analysis](https://cloud.google.com/blog/products/devops-sre/canary-analysis-lessons-learned-and-best-practices-from-google-and-waze): Lessons learned and best practices from Google and Waze
 - [Spinnaker](https://github.com/spinnaker/spinnaker): is an open source, multi-cloud continuous delivery platform for releasing software changes with high velocity and confidence.
 - [Actions](https://github.com/maddox/actions): A collection of useful GitHub Actions.
+- [RepoDoctor](https://github.com/Feynman-13/repo-doctor): Open source repository-health CLI and GitHub Action with 36 checks, HTML/JSON/SARIF reports, baseline diffs and configurable CI thresholds.
 - [When the going gets tough](https://lambdasec.github.io/When-the-going-gets-tough-Understanding-the-challenges-with-Product-commoditization-in-SCA/): Understanding the challenges with Product commoditization in SCA
 - [Examples and customization tricks](https://docs.pytest.org/en/latest/example/index.html)
 - [An introduction to deterministic builds with C/C++](https://blog.conan.io/2019/09/02/Deterministic-builds-with-C-C++.html)
