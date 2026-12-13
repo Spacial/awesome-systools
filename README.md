@@ -1024,6 +1024,7 @@ ansible_python_interpreter=/usr/bin/python3
 - [How to Mount a USB Drive as an ESXi Datastore](https://www.micronauts.us/2015/10/05/how-to-mount-a-usb-drive-as-an-esxi-datastore/)
 - [ESXi commandline work](http://www.yellow-bricks.com/2011/11/16/esxi-commandline-work/)
 - [Unregister invalid VMs using ESXi command-line](https://www.sbarjatiya.com/notes_wiki/index.php/Unregister_invalid_VMs_using_ESXi_command-line)
+- [ZeroLog Migrate](https://github.com/ZerologCH/zerolog-migrate): MIT-licensed VMware ESXi/vSphere to Proxmox VE migration planner (offline WebAssembly) and local Rust CLI/runner supporting cold and CBT warm migrations without VDDK.
 
 ### Containers
 
