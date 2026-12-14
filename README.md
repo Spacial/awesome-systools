@@ -329,6 +329,7 @@ ansible_python_interpreter=/usr/bin/python3
 
 - [A UNIX security auditing tool based on several security frameworks](https://github.com/lateralblast/lunar)
 - [The 101 of ELF files on Linux](https://linux-audit.com/elf-binaries-on-linux-understanding-and-analysis/): Understanding and Analysis
+- [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - Offline SHA-256 and optional Ed25519 release evidence bundle verifier CLI (MIT, Python 3.10+).
 
 ### Hardening
 
