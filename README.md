@@ -6,6 +6,8 @@
 - [Awesome-Selfhosted](https://github.com/Kickball/awesome-selfhosted): This is a list of Free Software network services and web applications which can be hosted locally. Selfhosting is the process of locally hosting and managing applications instead of renting from SaaS providers.
 - [Lucid Index](https://selfhostedsource.tech/self-hosted): This site's goal is to help you find the software you need as quickly as possible.
 - [Awesome Sysadmin](https://github.com/n1trux/awesome-sysadmin): A curated list of amazingly awesome open source sysadmin resources.
+- [Awesome Dev Tools](https://github.com/open-lists/awesome-dev-tools): A curated list of command-line, Git, API, database, container and tunnel tools that work across languages.
+- [Awesome Privacy Analytics](https://github.com/open-lists/awesome-privacy-analytics): A curated list of web and product analytics that work without cookies or run on your own server.
 
 ## Reliability
 
