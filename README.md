@@ -368,6 +368,7 @@ ansible_python_interpreter=/usr/bin/python3
 - [solo-hw](https://github.com/SoloKeysSec/solo-hw): Hardware sources for Solo
 - [ssh-auditor](https://github.com/ncsa/ssh-auditor): The best way to scan for weak ssh passwords on your network
 - [Streisand](https://github.com/StreisandEffect/streisand) sets up a new server running your choice of WireGuard, OpenConnect, OpenSSH, OpenVPN, Shadowsocks, sslh, Stunnel, or a Tor bridge. It also generates custom instructions for all of these services. At the end of the run you are given an HTML file with instructions that can be shared with friends, family members, and fellow activists.
+- [systemd Service Hardening: What the Exposure Score Does Not Tell You](https://secure-os.org/articles/systemd-service-hardening/): What `systemd-analyze security` measures, what it cannot see, and which unit directives (ProtectSystem, NoNewPrivileges, SystemCallFilter) only work when combined.
 - [The Practical Linux Hardening Guide](https://github.com/trimstray/the-practical-linux-hardening-guide): 🔥 This guide details the planning and the tools involved in creating a secure Linux production systems - work in progress.
 - [This is a practical guide to using YubiKey as a SmartCard for storing GPG encryption and signing keys.](https://github.com/drduh/YubiKey-Guide)
 - [tls-what-can-go-wrong](https://github.com/hannob/tls-what-can-go-wrong): TLS - what can go wrong?
