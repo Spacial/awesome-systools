@@ -1062,6 +1062,7 @@ ansible_python_interpreter=/usr/bin/python3
   - [Docker Exec - How to Connect to a Docker Container - LinuxBuz](https://linuxbuz.com/docker-tutorial/docker-exec-command-to-connect-to-docker-container)
   - [How to expose port in Docker container](https://itsyndicate.org/blog/how-to-expose-port-in-docker-container/)
   - [Docker Port Mapping by example](https://shravan-kuchkula.github.io/cloud/docker-port-mapping/#publish-all--p--and-publish--p-flags-to-map-ports)
+  - [compose-check](https://github.com/motsell/compose-check): Zero-dependency MIT Node.js (>=22) ESM CLI and GitHub Action running an offline migration-readiness checklist on normalized Docker Compose JSON (review cues for volumes, host paths, images, dependencies, and external resources; exits 1 only on important cues, not a Compose validator or security scanner).
   - Dockerize LaTeX:
     - [latex-docker](https://github.com/blang/latex-docker): Docker-based latex compilation
     - [latex](https://github.com/ctornau/latex): Latex Docker Image
