@@ -688,6 +688,7 @@ ansible_python_interpreter=/usr/bin/python3
 ### DNS
 
 - [lexicon](https://github.com/AnalogJ/lexicon): Manipulate DNS records on various DNS providers in a standardized way.
+- [bulktechstack-cli](https://github.com/HLong93/bulktechstack/tree/main/packages/cli): Export MX and DMARC records for a list of domains as CSV or JSON.
 - [DNS flag day](https://dnsflagday.net/): The current DNS is unnecessarily slow and suffers from inability to deploy new features. To remediate these problems, vendors of DNS software and also big public DNS providers are going to remove certain workarounds on February 1st, 2019.
 - [DNS Servers You Should Have Memorized](https://danielmiessler.com/blog/dns-servers-you-should-have-memorized/): The latest DNS server IPs are easier to remember and offer privacy and filtering functionality
 - [BeGoneAds](https://github.com/anned20/begoneads) is a script that puts some popular hosts file lists into the systems hosts file as a adblocker measure.
