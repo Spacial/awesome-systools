@@ -453,6 +453,7 @@ ansible_python_interpreter=/usr/bin/python3
 - [How I made my own WireGuard VPN server](https://techcrunch.com/2018/07/28/how-i-made-my-own-wireguard-vpn-server/)
 - [Secure & Ad-free Internet Anywhere With Streisand and Pi Hole](https://ifelse.io/2019/01/12/secure-ad-free-internet-anywhere-with-streisand-and-pi-hole/)
 - [DSVPN](https://github.com/jedisct1/dsvpn): A Dead Simple VPN.
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench): Free VPN and free proxies in one app, with a command line and a Docker image for a server.
 - [Build a virtual private network with Wireguard](https://fedoramagazine.org/build-a-virtual-private-network-with-wireguard/)
 
 ### Privacy
