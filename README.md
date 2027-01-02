@@ -1146,6 +1146,7 @@ ansible_python_interpreter=/usr/bin/python3
 - [Kingfisher](https://github.com/onevcat/Kingfisher): A lightweight, pure-Swift library for downloading and caching images from the web.
 - [Maestral](https://github.com/SamSchott/maestral): Open-source Dropbox client for macOS and Linux.
 - [LinearMouse](https://linearmouse.app/pt-BR/):  The mouse and trackpad utility for Mac. [repo](https://github.com/linearmouse/linearmouse)
+- [ScrollCadence](https://github.com/coderpan/ScrollCadence): MIT-licensed pure-Swift 6 AppKit diagnostic package for comparing macOS scroll-event timestamps against handler arrival timing on 60 Hz and 120 Hz pipelines.
 
 ## Windows
 
